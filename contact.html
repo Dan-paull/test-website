@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Test Website | Forms & Validation Testing</title>
+  <meta name="description" content="Get in touch with us through our comprehensive contact forms featuring validation, multiple input types, and conditional fields.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav data-testid="main-navigation">
+    <ul>
+      <li class="logo">Velocity Digital</li>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="advanced-features.html">Advanced</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" data-testid="contact-hero">
+    <h1>Contact Us</h1>
+    <p>We'd love to hear from you - get in touch today!</p>
+  </section>
+
+  <!-- Main Content -->
+  <main class="container">
+    <!-- Contact Information Cards -->
+    <section data-testid="contact-info-section">
+      <h2>Get In Touch</h2>
+      <div class="card-grid">
+        <div class="card">
+          <h3>📧 Email</h3>
+          <p><strong>General Inquiries:</strong><br>contact@velocitydigital.com</p>
+          <p><strong>Sales:</strong><br>sales@testsite.com</p>
+          <p><strong>Support:</strong><br>support@testsite.com</p>
+        </div>
+
+        <div class="card">
+          <h3>📞 Phone</h3>
+          <p><strong>Main Office:</strong><br>(415) 555-8800</p>
+          <p><strong>Sales:</strong><br>(555) 123-4568</p>
+          <p><strong>Support:</strong><br>(555) 123-4569</p>
+          <p><em>Available Mon-Fri, 9AM-5PM EST</em></p>
+        </div>
+
+        <div class="card">
+          <h3>📍 Location</h3>
+          <p><strong>Main Office:</strong></p>
+          <address>
+            123 Test Street<br>
+            Suite 400<br>
+            Tech City, TC 12345<br>
+            United States
+          </address>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Contact Form -->
+    <section class="mt-2" data-testid="main-contact-form-section">
+      <h2>Send Us a Message</h2>
+      <div class="form-container">
+        <form data-validate data-testid="main-contact-form">
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" required placeholder="John Doe">
+            <span class="error-message"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" required placeholder="john@example.com">
+            <span class="error-message"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" name="phone" required placeholder="(415) 555-8800">
+            <span class="error-message"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="company">Company/Organization</label>
+            <input type="text" id="company" name="company" placeholder="Acme Corporation">
+          </div>
+
+          <div class="form-group">
+            <label for="inquiry-type">Type of Inquiry *</label>
+            <select id="inquiry-type" name="inquiry-type" required>
+              <option value="">-- Select One --</option>
+              <option value="general">General Question</option>
+              <option value="sales">Sales Inquiry</option>
+              <option value="support">Technical Support</option>
+              <option value="partnership">Partnership Opportunity</option>
+              <option value="feedback">Feedback</option>
+              <option value="other">Other</option>
+            </select>
+            <span class="error-message"></span>
+          </div>
+
+          <div class="form-group">
+            <label>Preferred Contact Method *</label>
+            <div class="radio-group">
+              <label>
+                <input type="radio" name="contact-method" value="email" required>
+                Email
+              </label>
+              <label>
+                <input type="radio" name="contact-method" value="phone">
+                Phone
+              </label>
+              <label>
+                <input type="radio" name="contact-method" value="either">
+                Either
+              </label>
+            </div>
+            <span class="error-message"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="6" required placeholder="Please describe your inquiry in detail..."></textarea>
+            <span class="error-message"></span>
+          </div>
+
+          <div class="form-group">
+            <label>Areas of Interest (select all that apply)</label>
+            <div class="checkbox-group">
+              <label>
+                <input type="checkbox" name="interests" value="web-dev">
+                Web Development
+              </label>
+              <label>
+                <input type="checkbox" name="interests" value="mobile-dev">
+                Mobile App Development
+              </label>
+              <label>
+                <input type="checkbox" name="interests" value="data-analytics">
+                Data Analytics
+              </label>
+              <label>
+                <input type="checkbox" name="interests" value="consulting">
+                Technology Consulting
+              </label>
+              <label>
+                <input type="checkbox" name="interests" value="maintenance">
+                Maintenance & Support
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>
+              <input type="checkbox" name="newsletter" value="yes">
+              Subscribe to our newsletter for updates and special offers
+            </label>
+          </div>
+
+          <div class="form-group">
+            <label>
+              <input type="checkbox" name="privacy" value="agreed" required>
+              I agree to the <a href="#">Privacy Policy</a> and <a href="#">Terms of Service</a> *
+            </label>
+            <span class="error-message"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Quote Request Form -->
+    <section class="mt-2" data-testid="quote-form-section">
+      <h2>Request a Quote</h2>
+      <div class="form-container">
+        <form data-validate data-testid="quote-form">
+          <h3>Project Information</h3>
+
+          <div class="form-group">
+            <label for="project-name">Project Name *</label>
+            <input type="text" id="project-name" name="project-name" required placeholder="My Awesome Project">
+            <span class="error-message"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="service-type">Service Type *</label>
+            <select id="service-type" name="service-type" required>
+              <option value="">-- Select Service --</option>
+              <option value="web-development">Web Development</option>
+              <option value="mobile-app">Mobile App Development</option>
+              <option value="data-analytics">Data Analytics</option>
+              <option value="consulting">Consulting</option>
+              <option value="multiple">Multiple Services</option>
+            </select>
+            <span class="error-message"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="budget">Budget Range *</label>
+            <select id="budget" name="budget" required>
+              <option value="">-- Select Budget --</option>
+              <option value="under-10k">Under $10,000</option>
+              <option value="10k-25k">$10,000 - $25,000</option>
+              <option value="25k-50k">$25,000 - $50,000</option>
+              <option value="50k-100k">$50,000 - $100,000</option>
+              <option value="100k-plus">$100,000+</option>
+              <option value="not-sure">Not Sure Yet</option>
+            </select>
+            <span class="error-message"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="timeline">Desired Timeline *</label>
+            <select id="timeline" name="timeline" required>
+              <option value="">-- Select Timeline --</option>
+              <option value="urgent">Urgent (1-2 months)</option>
+              <option value="normal">Normal (3-4 months)</option>
+              <option value="flexible">Flexible (5+ months)</option>
+              <option value="planning">Still Planning</option>
+            </select>
+            <span class="error-message"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="project-description">Project Description *</label>
+            <textarea id="project-description" name="project-description" rows="8" required placeholder="Please provide details about your project: goals, requirements, technical specifications, target audience, etc."></textarea>
+            <span class="error-message"></span>
+          </div>
+
+          <h3 class="mt-2">Contact Information</h3>
+
+          <div class="form-group">
+            <label for="quote-name">Full Name *</label>
+            <input type="text" id="quote-name" name="quote-name" required>
+            <span class="error-message"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="quote-email">Email *</label>
+            <input type="email" id="quote-email" name="quote-email" required>
+            <span class="error-message"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="quote-phone">Phone *</label>
+            <input type="tel" id="quote-phone" name="quote-phone" required>
+            <span class="error-message"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="quote-company">Company *</label>
+            <input type="text" id="quote-company" name="quote-company" required>
+            <span class="error-message"></span>
+          </div>
+
+          <div class="form-group">
+            <label>Additional Requirements (select all that apply)</label>
+            <div class="checkbox-group">
+              <label>
+                <input type="checkbox" name="requirements" value="responsive">
+                Responsive Design (Mobile-Friendly)
+              </label>
+              <label>
+                <input type="checkbox" name="requirements" value="seo">
+                SEO Optimization
+              </label>
+              <label>
+                <input type="checkbox" name="requirements" value="analytics">
+                Analytics Integration
+              </label>
+              <label>
+                <input type="checkbox" name="requirements" value="cms">
+                Content Management System
+              </label>
+              <label>
+                <input type="checkbox" name="requirements" value="ecommerce">
+                E-commerce Functionality
+              </label>
+              <label>
+                <input type="checkbox" name="requirements" value="api">
+                API Integration
+              </label>
+              <label>
+                <input type="checkbox" name="requirements" value="multilingual">
+                Multi-language Support
+              </label>
+              <label>
+                <input type="checkbox" name="requirements" value="hosting">
+                Hosting & Maintenance
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="file-upload">Attach Documents (specifications, wireframes, etc.)</label>
+            <input type="file" id="file-upload" name="file-upload" multiple accept=".pdf,.doc,.docx,.png,.jpg,.jpeg">
+            <small>Accepted formats: PDF, DOC, DOCX, PNG, JPG (Max 10MB per file)</small>
+          </div>
+
+          <div class="form-group">
+            <label for="referral">How did you hear about us?</label>
+            <select id="referral" name="referral">
+              <option value="">-- Optional --</option>
+              <option value="google">Google Search</option>
+              <option value="social">Social Media</option>
+              <option value="referral">Referral from Friend/Colleague</option>
+              <option value="advertisement">Advertisement</option>
+              <option value="blog">Blog/Article</option>
+              <option value="event">Event/Conference</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Submit Quote Request</button>
+          <button type="reset" class="btn btn-secondary">Clear Form</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Support Request Form (Accordion Style) -->
+    <section class="mt-2" data-testid="support-form-section">
+      <h2>Technical Support</h2>
+      <div class="accordion">
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <h3>Submit a Support Ticket</h3>
+            <span class="accordion-icon">▼</span>
+          </div>
+          <div class="accordion-content">
+            <div class="accordion-body">
+              <form data-validate data-testid="support-form">
+                <div class="form-group">
+                  <label for="support-name">Your Name *</label>
+                  <input type="text" id="support-name" name="support-name" required>
+                  <span class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="support-email">Email *</label>
+                  <input type="email" id="support-email" name="support-email" required>
+                  <span class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="ticket-type">Issue Type *</label>
+                  <select id="ticket-type" name="ticket-type" required>
+                    <option value="">-- Select Type --</option>
+                    <option value="bug">Bug Report</option>
+                    <option value="feature">Feature Request</option>
+                    <option value="performance">Performance Issue</option>
+                    <option value="security">Security Concern</option>
+                    <option value="access">Login/Access Issue</option>
+                    <option value="billing">Billing Question</option>
+                    <option value="other">Other</option>
+                  </select>
+                  <span class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="priority">Priority Level *</label>
+                  <div class="radio-group">
+                    <label>
+                      <input type="radio" name="priority" value="low" required>
+                      Low - General inquiry
+                    </label>
+                    <label>
+                      <input type="radio" name="priority" value="medium">
+                      Medium - Functionality impaired
+                    </label>
+                    <label>
+                      <input type="radio" name="priority" value="high">
+                      High - Service unavailable
+                    </label>
+                    <label>
+                      <input type="radio" name="priority" value="critical">
+                      Critical - Complete system outage
+                    </label>
+                  </div>
+                  <span class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="subject">Subject *</label>
+                  <input type="text" id="subject" name="subject" required placeholder="Brief description of the issue">
+                  <span class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="issue-description">Detailed Description *</label>
+                  <textarea id="issue-description" name="issue-description" rows="8" required placeholder="Please provide:&#10;- What you were trying to do&#10;- What actually happened&#10;- Steps to reproduce the issue&#10;- Any error messages you received"></textarea>
+                  <span class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="browser">Browser/Environment Information</label>
+                  <input type="text" id="browser" name="browser" placeholder="e.g., Chrome 120, Safari 17, Mobile iOS 17">
+                </div>
+
+                <div class="form-group">
+                  <label for="screenshot">Attach Screenshots</label>
+                  <input type="file" id="screenshot" name="screenshot" multiple accept="image/*">
+                  <small>Screenshots help us understand and resolve issues faster</small>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Submit Ticket</button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <h3>Frequently Asked Questions</h3>
+            <span class="accordion-icon">▼</span>
+          </div>
+          <div class="accordion-content">
+            <div class="accordion-body">
+              <h4>Common Questions:</h4>
+
+              <details>
+                <summary><strong>What are your support hours?</strong></summary>
+                <p>Our support team is available Monday through Friday, 9 AM to 5 PM EST. Enterprise customers have access to 24/7 support.</p>
+              </details>
+
+              <details>
+                <summary><strong>How quickly will I receive a response?</strong></summary>
+                <p>Response times vary by priority level and service tier:</p>
+                <ul>
+                  <li>Critical issues: Within 4 hours (Enterprise)</li>
+                  <li>High priority: Within 24 hours</li>
+                  <li>Medium priority: Within 48 hours</li>
+                  <li>Low priority: Within 3-5 business days</li>
+                </ul>
+              </details>
+
+              <details>
+                <summary><strong>Can I track my support ticket?</strong></summary>
+                <p>Yes! After submitting a ticket, you'll receive an email with a ticket number and tracking link.</p>
+              </details>
+
+              <details>
+                <summary><strong>Do you offer phone support?</strong></summary>
+                <p>Phone support is available for Professional and Enterprise customers. Basic plan customers can request a callback.</p>
+              </details>
+
+              <details>
+                <summary><strong>What information should I include in a bug report?</strong></summary>
+                <p>For the fastest resolution, please include:</p>
+                <ol>
+                  <li>Steps to reproduce the issue</li>
+                  <li>Expected vs. actual behavior</li>
+                  <li>Browser and operating system details</li>
+                  <li>Screenshots or screen recordings if possible</li>
+                  <li>Any error messages displayed</li>
+                </ol>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Office Hours & Availability -->
+    <section class="mt-2 mb-2" data-testid="hours-section">
+      <h2>Office Hours & Availability</h2>
+      <div class="table-container">
+        <table data-testid="hours-table">
+          <caption>Contact Center Hours (EST)</caption>
+          <thead>
+            <tr>
+              <th>Department</th>
+              <th>Monday - Friday</th>
+              <th>Saturday</th>
+              <th>Sunday</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Sales</strong></td>
+              <td>9:00 AM - 7:00 PM</td>
+              <td>10:00 AM - 4:00 PM</td>
+              <td>Closed</td>
+            </tr>
+            <tr>
+              <td><strong>Technical Support (Basic)</strong></td>
+              <td>9:00 AM - 5:00 PM</td>
+              <td>Closed</td>
+              <td>Closed</td>
+            </tr>
+            <tr>
+              <td><strong>Technical Support (Professional)</strong></td>
+              <td>7:00 AM - 11:00 PM</td>
+              <td>9:00 AM - 9:00 PM</td>
+              <td>9:00 AM - 9:00 PM</td>
+            </tr>
+            <tr>
+              <td><strong>Technical Support (Enterprise)</strong></td>
+              <td colspan="3">24/7/365</td>
+            </tr>
+            <tr>
+              <td><strong>General Inquiries</strong></td>
+              <td>9:00 AM - 5:00 PM</td>
+              <td>Closed</td>
+              <td>Closed</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="4"><em>Holiday hours may vary. Check our <a href="#">Holiday Schedule</a> for details.</em></td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </section>
+
+    <!-- Map Section (Placeholder) -->
+    <section class="mt-2 mb-2" data-testid="map-section">
+      <h2>Visit Our Office</h2>
+      <div class="card">
+        <div style="background: #e1e8ed; height: 400px; display: flex; align-items: center; justify-content: center; border-radius: 4px;">
+          <div style="text-align: center;">
+            <p><strong>Interactive Map Placeholder</strong></p>
+            <p>123 Test Street, Suite 400<br>Tech City, TC 12345</p>
+            <p><a href="#" class="btn btn-primary">Get Directions</a></p>
+          </div>
+        </div>
+        <div class="mt-2">
+          <h3>Visitor Information:</h3>
+          <ul>
+            <li>🅿️ Free parking available in the building garage</li>
+            <li>🚇 Metro accessible (Blue Line, Tech Station)</li>
+            <li>♿ Wheelchair accessible entrance on Main Street</li>
+            <li>🏢 Check in at reception desk on 4th floor</li>
+            <li>📅 Visits by appointment only</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer data-testid="main-footer">
+    <div class="footer-grid">
+      <div class="footer-section">
+        <h4>About Velocity Digital</h4>
+        <p>Leading enterprise technology consulting firm specializing in digital transformation, custom software development, and cloud solutions since 2010.</p>
+      </div>
+
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="blog.html">Blog</a></li>
+      <li><a href="advanced-features.html">Advanced</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#web">Web Development</a></li>
+          <li><a href="services.html#mobile">Mobile Apps</a></li>
+          <li><a href="services.html#data">Data Analytics</a></li>
+          <li><a href="services.html#consulting">Consulting</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Contact Info</h4>
+        <p>Email: contact@velocitydigital.com</p>
+        <p>Phone: (415) 555-8800</p>
+        <p>Address: 1425 Market Street, Suite 2200, San Francisco, CA 94103</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

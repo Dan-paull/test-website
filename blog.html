@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog - Test Website | Articles & Resources</title>
+  <meta name="description" content="Read our latest articles on web development, mobile apps, data analytics, and technology trends.">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .filter-buttons {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin: 2rem 0;
+    }
+
+    .filter-btn {
+      padding: 0.5rem 1.5rem;
+      border: 2px solid var(--primary-color);
+      background: white;
+      color: var(--primary-color);
+      border-radius: 20px;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--primary-color);
+      color: white;
+    }
+
+    .blog-card {
+      background: white;
+      border-radius: 8px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    .blog-meta {
+      color: #666;
+      font-size: 0.9rem;
+      margin-bottom: 1rem;
+    }
+
+    .blog-tags {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-top: 1rem;
+    }
+
+    .tag {
+      background: var(--light-bg);
+      padding: 0.25rem 0.75rem;
+      border-radius: 12px;
+      font-size: 0.85rem;
+    }
+
+    .pagination {
+      display: flex;
+      justify-content: center;
+      gap: 0.5rem;
+      margin: 2rem 0;
+    }
+
+    .page-link {
+      padding: 0.5rem 1rem;
+      border: 1px solid var(--border-color);
+      background: white;
+      cursor: pointer;
+      text-decoration: none;
+      color: var(--text-color);
+      border-radius: 4px;
+    }
+
+    .page-link.active {
+      background: var(--primary-color);
+      color: white;
+      border-color: var(--primary-color);
+    }
+
+    .page-link:hover:not(.active) {
+      background: var(--light-bg);
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav data-testid="main-navigation">
+    <ul>
+      <li class="logo">Velocity Digital</li>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="advanced-features.html">Advanced</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" data-testid="blog-hero">
+    <h1>Technology Insights Blog</h1>
+    <p>Expert perspectives on web development, mobile apps, data analytics, and more</p>
+  </section>
+
+  <!-- Main Content -->
+  <main class="container">
+    <!-- Filter Section -->
+    <section data-testid="blog-filters">
+      <h2 class="text-center">Filter by Topic</h2>
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All Articles</button>
+        <button class="filter-btn" data-filter="web-development">Web Development</button>
+        <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+        <button class="filter-btn" data-filter="data-analytics">Data Analytics</button>
+        <button class="filter-btn" data-filter="ai-ml">AI & Machine Learning</button>
+        <button class="filter-btn" data-filter="best-practices">Best Practices</button>
+      </div>
+    </section>
+
+    <!-- Blog Posts -->
+    <section data-testid="blog-posts">
+      <!-- Post 1 -->
+      <article class="blog-card" data-category="web-development">
+        <h2>Building Scalable Web Applications with React and TypeScript</h2>
+        <div class="blog-meta">
+          <span>📅 January 15, 2024</span> •
+          <span>✍️ Sarah Johnson</span> •
+          <span>⏱️ 8 min read</span>
+        </div>
+        <p>Modern web applications demand robust architecture and type safety. In this comprehensive guide, we explore how combining React 19 with TypeScript creates a powerful foundation for scalable applications.</p>
+
+        <h3>Key Topics Covered:</h3>
+        <ul>
+          <li>Setting up a TypeScript + React project with Vite</li>
+          <li>Component architecture and composition patterns</li>
+          <li>State management strategies (Context, Redux, Zustand)</li>
+          <li>Performance optimization techniques</li>
+          <li>Testing strategies for TypeScript components</li>
+        </ul>
+
+        <div class="code-block">
+          <code>
+// Example: Type-safe component with props
+interface ButtonProps {
+  variant: 'primary' | 'secondary';
+  onClick: () => void;
+  children: React.ReactNode;
+  disabled?: boolean;
+}
+
+const Button: React.FC&lt;ButtonProps&gt; = ({
+  variant,
+  onClick,
+  children,
+  disabled = false
+}) => {
+  return (
+    &lt;button
+      className={`btn btn-${variant}`}
+      onClick={onClick}
+      disabled={disabled}
+    &gt;
+      {children}
+    &lt;/button&gt;
+  );
+};
+          </code>
+        </div>
+
+        <p>TypeScript provides compile-time type checking, catching errors before runtime and improving developer experience with intelligent autocomplete.</p>
+
+        <details>
+          <summary>Advanced Patterns</summary>
+          <div class="mt-2">
+            <h4>1. Generic Components</h4>
+            <p>Create reusable components that work with different data types:</p>
+            <div class="code-block">
+              <code>
+interface ListProps&lt;T&gt; {
+  items: T[];
+  renderItem: (item: T) => React.ReactNode;
+}
+
+function List&lt;T&gt;({ items, renderItem }: ListProps&lt;T&gt;) {
+  return &lt;div&gt;{items.map(renderItem)}&lt;/div&gt;;
+}
+              </code>
+            </div>
+
+            <h4>2. Compound Components</h4>
+            <p>Build flexible component APIs using the compound component pattern.</p>
+
+            <h4>3. Render Props vs Hooks</h4>
+            <p>Compare different composition patterns and when to use each.</p>
+          </div>
+        </details>
+
+        <div class="blog-tags">
+          <span class="tag">#React</span>
+          <span class="tag">#TypeScript</span>
+          <span class="tag">#WebDevelopment</span>
+          <span class="tag">#BestPractices</span>
+        </div>
+      </article>
+
+      <!-- Post 2 -->
+      <article class="blog-card" data-category="mobile">
+        <h2>Cross-Platform Mobile Development: React Native vs Flutter</h2>
+        <div class="blog-meta">
+          <span>📅 January 10, 2024</span> •
+          <span>✍️ Michael Chen</span> •
+          <span>⏱️ 10 min read</span>
+        </div>
+        <p>Choosing the right cross-platform framework can significantly impact your mobile development success. We compare two leading solutions: React Native and Flutter.</p>
+
+        <h3>Comparison Table:</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Aspect</th>
+              <th>React Native</th>
+              <th>Flutter</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Language</strong></td>
+              <td>JavaScript/TypeScript</td>
+              <td>Dart</td>
+            </tr>
+            <tr>
+              <td><strong>Performance</strong></td>
+              <td>Good (JS bridge)</td>
+              <td>Excellent (compiled to native)</td>
+            </tr>
+            <tr>
+              <td><strong>UI Components</strong></td>
+              <td>Native components</td>
+              <td>Custom widgets</td>
+            </tr>
+            <tr>
+              <td><strong>Learning Curve</strong></td>
+              <td>Lower (if know JS)</td>
+              <td>Moderate (learn Dart)</td>
+            </tr>
+            <tr>
+              <td><strong>Hot Reload</strong></td>
+              <td>✓ Yes</td>
+              <td>✓ Yes</td>
+            </tr>
+            <tr>
+              <td><strong>Community</strong></td>
+              <td>⭐⭐⭐⭐⭐ Large</td>
+              <td>⭐⭐⭐⭐ Growing</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>When to Choose React Native:</h3>
+        <ul>
+          <li>Team has strong JavaScript/React experience</li>
+          <li>Want to share code with web application</li>
+          <li>Need access to many third-party packages</li>
+          <li>Prioritize development speed</li>
+        </ul>
+
+        <h3>When to Choose Flutter:</h3>
+        <ul>
+          <li>Performance is critical</li>
+          <li>Want consistent UI across platforms</li>
+          <li>Building complex animations</li>
+          <li>Starting fresh without JS legacy</li>
+        </ul>
+
+        <div class="accordion mt-2">
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h4>Code Examples</h4>
+              <span class="accordion-icon">▼</span>
+            </div>
+            <div class="accordion-content">
+              <div class="accordion-body">
+                <h5>React Native Button:</h5>
+                <div class="code-block">
+                  <code>
+import { TouchableOpacity, Text } from 'react-native';
+
+const CustomButton = ({ onPress, title }) => (
+  &lt;TouchableOpacity
+    onPress={onPress}
+    style={styles.button}
+  &gt;
+    &lt;Text style={styles.text}&gt;{title}&lt;/Text&gt;
+  &lt;/TouchableOpacity&gt;
+);
+                  </code>
+                </div>
+
+                <h5>Flutter Button:</h5>
+                <div class="code-block">
+                  <code>
+ElevatedButton(
+  onPressed: () {
+    // Handle press
+  },
+  child: Text('Press Me'),
+  style: ElevatedButton.styleFrom(
+    primary: Colors.blue,
+    padding: EdgeInsets.all(16),
+  ),
+)
+                  </code>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="blog-tags">
+          <span class="tag">#MobileApp</span>
+          <span class="tag">#ReactNative</span>
+          <span class="tag">#Flutter</span>
+          <span class="tag">#CrossPlatform</span>
+        </div>
+      </article>
+
+      <!-- Post 3 -->
+      <article class="blog-card" data-category="data-analytics">
+        <h2>Modern Data Stack: Building Scalable Analytics Pipelines</h2>
+        <div class="blog-meta">
+          <span>📅 January 5, 2024</span> •
+          <span>✍️ David Kim</span> •
+          <span>⏱️ 12 min read</span>
+        </div>
+        <p>The modern data stack has revolutionized how organizations handle data. Learn how to build robust, scalable analytics infrastructure using cloud-native tools.</p>
+
+        <h3>Modern Data Stack Components:</h3>
+        <div class="tabs">
+          <div class="tab-buttons">
+            <button class="tab-button active" data-tab="tab-ingestion">Data Ingestion</button>
+            <button class="tab-button" data-tab="tab-storage">Storage</button>
+            <button class="tab-button" data-tab="tab-transformation">Transformation</button>
+            <button class="tab-button" data-tab="tab-visualization">Visualization</button>
+          </div>
+
+          <div id="tab-ingestion" class="tab-content active">
+            <h4>Data Ingestion Tools:</h4>
+            <ul>
+              <li><strong>Fivetran:</strong> Automated data connectors for 200+ sources</li>
+              <li><strong>Airbyte:</strong> Open-source alternative with custom connectors</li>
+              <li><strong>Stitch:</strong> Simple setup for common data sources</li>
+              <li><strong>Custom ETL:</strong> Apache Airflow for complex workflows</li>
+            </ul>
+            <div class="code-block">
+              <code>
+# Example Airflow DAG for data ingestion
+from airflow import DAG
+from airflow.operators.python_operator import PythonOperator
+
+dag = DAG('data_ingestion', schedule_interval='@daily')
+
+ingest_task = PythonOperator(
+    task_id='ingest_data',
+    python_callable=ingest_from_source,
+    dag=dag
+)
+              </code>
+            </div>
+          </div>
+
+          <div id="tab-storage" class="tab-content">
+            <h4>Data Warehouse Options:</h4>
+            <table>
+              <thead>
+                <tr>
+                  <th>Solution</th>
+                  <th>Best For</th>
+                  <th>Pricing Model</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Snowflake</td>
+                  <td>Enterprise scale</td>
+                  <td>Compute + Storage</td>
+                </tr>
+                <tr>
+                  <td>BigQuery</td>
+                  <td>Google Cloud users</td>
+                  <td>Query-based</td>
+                </tr>
+                <tr>
+                  <td>Redshift</td>
+                  <td>AWS ecosystem</td>
+                  <td>Node hours</td>
+                </tr>
+                <tr>
+                  <td>Databricks</td>
+                  <td>Data science workloads</td>
+                  <td>DBU-based</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div id="tab-transformation" class="tab-content">
+            <h4>Data Transformation with dbt:</h4>
+            <p>dbt (data build tool) has become the standard for data transformation in the modern data stack.</p>
+            <div class="code-block">
+              <code>
+-- models/staging/stg_orders.sql
+WITH source AS (
+  SELECT * FROM {{ source('raw', 'orders') }}
+),
+
+transformed AS (
+  SELECT
+    order_id,
+    customer_id,
+    order_date,
+    total_amount,
+    CASE
+      WHEN total_amount > 1000 THEN 'high'
+      WHEN total_amount > 500 THEN 'medium'
+      ELSE 'low'
+    END AS order_value_tier
+  FROM source
+  WHERE order_date >= '2024-01-01'
+)
+
+SELECT * FROM transformed
+              </code>
+            </div>
+          </div>
+
+          <div id="tab-visualization" class="tab-content">
+            <h4>Business Intelligence Tools:</h4>
+            <ul>
+              <li><strong>Tableau:</strong> Enterprise BI with powerful visualizations</li>
+              <li><strong>Looker:</strong> Modern BI with LookML modeling</li>
+              <li><strong>Metabase:</strong> Open-source, easy to use</li>
+              <li><strong>Power BI:</strong> Microsoft ecosystem integration</li>
+            </ul>
+          </div>
+        </div>
+
+        <blockquote class="mt-2">
+          "The modern data stack democratizes data analytics, allowing teams to move faster and make better decisions based on reliable data." - Data Engineering Best Practices
+        </blockquote>
+
+        <div class="blog-tags">
+          <span class="tag">#DataAnalytics</span>
+          <span class="tag">#ModernDataStack</span>
+          <span class="tag">#ETL</span>
+          <span class="tag">#DataWarehouse</span>
+        </div>
+      </article>
+
+      <!-- Post 4 -->
+      <article class="blog-card" data-category="ai-ml">
+        <h2>Implementing AI in Production: Lessons from Real-World Deployments</h2>
+        <div class="blog-meta">
+          <span>📅 December 28, 2023</span> •
+          <span>✍️ Lisa Thompson</span> •
+          <span>⏱️ 15 min read</span>
+        </div>
+        <p>Deploying AI models to production presents unique challenges. Here are practical lessons learned from dozens of production AI deployments.</p>
+
+        <h3>Common Pitfalls and Solutions:</h3>
+        <div class="accordion">
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h4>1. Model Performance Degradation</h4>
+              <span class="accordion-icon">▼</span>
+            </div>
+            <div class="accordion-content">
+              <div class="accordion-body">
+                <p><strong>Problem:</strong> ML models often degrade over time as data distributions change.</p>
+                <p><strong>Solution:</strong> Implement continuous monitoring and retraining pipelines.</p>
+                <div class="code-block">
+                  <code>
+# Monitoring script
+import numpy as np
+from scipy import stats
+
+def detect_drift(reference_data, current_data):
+    """Detect data drift using KS test"""
+    statistic, p_value = stats.ks_2samp(
+        reference_data,
+        current_data
+    )
+
+    if p_value < 0.05:
+        alert("Data drift detected!")
+        trigger_retraining_pipeline()
+                  </code>
+                </div>
+                <ul>
+                  <li>Monitor prediction distributions</li>
+                  <li>Track model performance metrics</li>
+                  <li>Set up automated alerts</li>
+                  <li>Schedule regular retraining</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h4>2. Latency and Scalability</h4>
+              <span class="accordion-icon">▼</span>
+            </div>
+            <div class="accordion-content">
+              <div class="accordion-body">
+                <p><strong>Problem:</strong> Complex models can be too slow for real-time applications.</p>
+                <p><strong>Solutions:</strong></p>
+                <ul>
+                  <li>Model optimization (quantization, pruning)</li>
+                  <li>Caching frequent predictions</li>
+                  <li>Batch prediction for non-real-time use cases</li>
+                  <li>Using model serving platforms (TensorFlow Serving, TorchServe)</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h4>3. Reproducibility and Version Control</h4>
+              <span class="accordion-icon">▼</span>
+            </div>
+            <div class="accordion-content">
+              <div class="accordion-body">
+                <p><strong>Problem:</strong> Difficulty reproducing model results and tracking experiments.</p>
+                <p><strong>Solution:</strong> Use MLOps tools for experiment tracking and model versioning.</p>
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Tool</th>
+                      <th>Purpose</th>
+                      <th>Key Features</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>MLflow</td>
+                      <td>Experiment tracking</td>
+                      <td>Metrics logging, model registry</td>
+                    </tr>
+                    <tr>
+                      <td>DVC</td>
+                      <td>Data versioning</td>
+                      <td>Git-like for data</td>
+                    </tr>
+                    <tr>
+                      <td>Weights & Biases</td>
+                      <td>Experiment tracking</td>
+                      <td>Visualization, collaboration</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="blog-tags">
+          <span class="tag">#AI</span>
+          <span class="tag">#MachineLearning</span>
+          <span class="tag">#MLOps</span>
+          <span class="tag">#Production</span>
+        </div>
+      </article>
+
+      <!-- Post 5 -->
+      <article class="blog-card" data-category="best-practices">
+        <h2>API Design Best Practices for RESTful Services</h2>
+        <div class="blog-meta">
+          <span>📅 December 20, 2023</span> •
+          <span>✍️ James Wilson</span> •
+          <span>⏱️ 7 min read</span>
+        </div>
+        <p>Well-designed APIs are crucial for successful software systems. Follow these best practices to create intuitive, maintainable, and scalable REST APIs.</p>
+
+        <h3>Core Principles:</h3>
+        <ol>
+          <li><strong>Use meaningful resource names:</strong> Plural nouns for collections</li>
+          <li><strong>Leverage HTTP methods correctly:</strong> GET, POST, PUT, PATCH, DELETE</li>
+          <li><strong>Version your API:</strong> Include version in URL or header</li>
+          <li><strong>Provide comprehensive error messages:</strong> Clear, actionable errors</li>
+          <li><strong>Implement pagination:</strong> Don't return massive datasets</li>
+          <li><strong>Use filtering and sorting:</strong> Allow clients to customize responses</li>
+        </ol>
+
+        <h3>Example API Endpoints:</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Method</th>
+              <th>Endpoint</th>
+              <th>Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>GET</td>
+              <td>/api/v1/users</td>
+              <td>List all users (paginated)</td>
+            </tr>
+            <tr>
+              <td>GET</td>
+              <td>/api/v1/users/{id}</td>
+              <td>Get specific user</td>
+            </tr>
+            <tr>
+              <td>POST</td>
+              <td>/api/v1/users</td>
+              <td>Create new user</td>
+            </tr>
+            <tr>
+              <td>PUT</td>
+              <td>/api/v1/users/{id}</td>
+              <td>Full update of user</td>
+            </tr>
+            <tr>
+              <td>PATCH</td>
+              <td>/api/v1/users/{id}</td>
+              <td>Partial update of user</td>
+            </tr>
+            <tr>
+              <td>DELETE</td>
+              <td>/api/v1/users/{id}</td>
+              <td>Delete user</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>Response Format Example:</h3>
+        <div class="code-block">
+          <code>
+{
+  "data": {
+    "id": "123",
+    "type": "user",
+    "attributes": {
+      "name": "John Doe",
+      "email": "john@example.com",
+      "created_at": "2024-01-01T00:00:00Z"
+    },
+    "relationships": {
+      "orders": {
+        "links": {
+          "related": "/api/v1/users/123/orders"
+        }
+      }
+    }
+  },
+  "meta": {
+    "version": "1.0",
+    "timestamp": "2024-01-15T10:30:00Z"
+  }
+}
+          </code>
+        </div>
+
+        <div class="blog-tags">
+          <span class="tag">#API</span>
+          <span class="tag">#REST</span>
+          <span class="tag">#BestPractices</span>
+          <span class="tag">#WebDevelopment</span>
+        </div>
+      </article>
+
+      <!-- Post 6 -->
+      <article class="blog-card" data-category="web-development">
+        <h2>Progressive Web Apps: Bridging Native and Web Experiences</h2>
+        <div class="blog-meta">
+          <span>📅 December 15, 2023</span> •
+          <span>✍️ Sarah Johnson</span> •
+          <span>⏱️ 9 min read</span>
+        </div>
+        <p>Progressive Web Apps (PWAs) combine the best of web and mobile apps. Learn how to build PWAs that provide native-like experiences.</p>
+
+        <h3>Key PWA Features:</h3>
+        <ul>
+          <li>✓ Offline functionality with Service Workers</li>
+          <li>✓ Installable on home screen</li>
+          <li>✓ Push notifications</li>
+          <li>✓ Fast loading with caching strategies</li>
+          <li>✓ Responsive design</li>
+          <li>✓ Secure (HTTPS required)</li>
+        </ul>
+
+        <p class="show-more-btn" data-target="pwa-more">Read More ▼</p>
+        <div id="pwa-more" style="display: none;">
+          <h3>Service Worker Implementation:</h3>
+          <div class="code-block">
+            <code>
+// service-worker.js
+self.addEventListener('install', (event) => {
+  event.waitUntil(
+    caches.open('v1').then((cache) => {
+      return cache.addAll([
+        '/',
+        '/styles.css',
+        '/script.js',
+        '/offline.html'
+      ]);
+    })
+  );
+});
+
+self.addEventListener('fetch', (event) => {
+  event.respondWith(
+    caches.match(event.request).then((response) => {
+      return response || fetch(event.request);
+    })
+  );
+});
+            </code>
+          </div>
+        </div>
+
+        <div class="blog-tags">
+          <span class="tag">#PWA</span>
+          <span class="tag">#WebDevelopment</span>
+          <span class="tag">#ServiceWorker</span>
+          <span class="tag">#Mobile</span>
+        </div>
+      </article>
+    </section>
+
+    <!-- Pagination -->
+    <section data-testid="pagination">
+      <div class="pagination">
+        <a href="#" class="page-link">← Previous</a>
+        <a href="#" class="page-link active">1</a>
+        <a href="#" class="page-link">2</a>
+        <a href="#" class="page-link">3</a>
+        <a href="#" class="page-link">4</a>
+        <a href="#" class="page-link">5</a>
+        <a href="#" class="page-link">Next →</a>
+      </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="mt-2 mb-2" data-testid="newsletter-section">
+      <div class="card text-center">
+        <h2>Subscribe to Our Newsletter</h2>
+        <p>Get the latest articles and insights delivered to your inbox weekly.</p>
+        <form data-validate style="max-width: 500px; margin: 2rem auto 0;">
+          <div class="form-group">
+            <input type="email" placeholder="Enter your email address" required>
+            <span class="error-message"></span>
+          </div>
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer data-testid="main-footer">
+    <div class="footer-grid">
+      <div class="footer-section">
+        <h4>About Velocity Digital</h4>
+        <p>Leading enterprise technology consulting firm specializing in digital transformation, custom software development, and cloud solutions since 2010.</p>
+      </div>
+
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="blog.html">Blog</a></li>
+      <li><a href="advanced-features.html">Advanced</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#web">Web Development</a></li>
+          <li><a href="services.html#mobile">Mobile Apps</a></li>
+          <li><a href="services.html#data">Data Analytics</a></li>
+          <li><a href="services.html#consulting">Consulting</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Contact Info</h4>
+        <p>Email: contact@velocitydigital.com</p>
+        <p>Phone: (415) 555-8800</p>
+        <p>Address: 1425 Market Street, Suite 2200, San Francisco, CA 94103</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

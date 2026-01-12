@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Velocity Digital Solutions | Enterprise Technology & Digital Transformation</title>
+  <meta name="description" content="Velocity Digital Solutions delivers cutting-edge technology consulting, custom software development, and digital transformation services to enterprise clients worldwide.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav data-testid="main-navigation">
+    <ul>
+      <li class="logo">Velocity Digital</li>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="advanced-features.html">Advanced</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" data-testid="hero-section">
+    <h1>Welcome to Velocity Digital Solutions</h1>
+    <p>Empowering enterprises through innovative technology and digital transformation</p>
+    <p class="hidden-content" id="hero-extra">With over 15 years of experience serving Fortune 500 companies, we deliver solutions that drive measurable business outcomes</p>
+    <button class="btn btn-primary show-more-btn" data-target="hero-extra">Show More ▼</button>
+  </section>
+
+  <!-- Main Content -->
+  <main class="container">
+    <!-- Features Section with Cards -->
+    <section data-testid="features-section">
+      <h2 class="text-center">Our Features</h2>
+      <div class="card-grid">
+        <article class="card" data-testid="feature-card-1">
+          <h3>Enterprise Solutions</h3>
+          <p>Scalable technology platforms designed for mission-critical business operations with robust architecture and proven reliability.</p>
+          <div class="tooltip">
+            Hover for details
+            <span class="tooltip-text">Our enterprise solutions include cloud infrastructure, microservices architecture, and real-time data processing</span>
+          </div>
+        </article>
+
+        <article class="card" data-testid="feature-card-2">
+          <h3>Digital Transformation</h3>
+          <p>End-to-end transformation services that modernize legacy systems and optimize business processes.</p>
+          <ul>
+            <li>Cloud migration strategies</li>
+            <li>Process automation</li>
+            <li>Legacy system modernization</li>
+          </ul>
+        </article>
+
+        <article class="card" data-testid="feature-card-3">
+          <h3>Custom Development</h3>
+          <p>Tailored software solutions built with cutting-edge technologies to meet your unique business requirements.</p>
+          <details>
+            <summary>Technologies We Use</summary>
+            <ul>
+              <li>React, Angular, Vue for frontend</li>
+              <li>Node.js, Python, Java for backend</li>
+              <li>AWS, Azure, GCP for cloud</li>
+              <li>PostgreSQL, MongoDB, Redis for data</li>
+            </ul>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <!-- Nested Content Section -->
+    <section class="mt-2" data-testid="nested-content-section">
+      <h2>Nested Content Structures</h2>
+      <div class="card">
+        <h3>Level 1: Main Container</h3>
+        <p>This section demonstrates deeply nested HTML structures that are challenging for content extractors.</p>
+
+        <div class="nested-level-2">
+          <h4>Level 2: Subsection</h4>
+          <p>Nested paragraphs with <strong>strong text</strong>, <em>emphasized text</em>, and <a href="#link">inline links</a>.</p>
+
+          <div class="nested-level-3">
+            <h5>Level 3: Deep Content</h5>
+            <ul>
+              <li>Item 1 with <code>inline code</code></li>
+              <li>Item 2 with nested list:
+                <ul>
+                  <li>Nested item 2.1</li>
+                  <li>Nested item 2.2 with <span class="tooltip">tooltip text<span class="tooltip-text">Hidden tooltip content</span></span></li>
+                  <li>Nested item 2.3 with more content:
+                    <ul>
+                      <li>Triple nested item 2.3.1</li>
+                      <li>Triple nested item 2.3.2</li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+              <li>Item 3</li>
+            </ul>
+
+            <div class="nested-level-4">
+              <h6>Level 4: Even Deeper</h6>
+              <p>This is <mark>highlighted text</mark> within deeply nested content.</p>
+              <blockquote>
+                "This is a blockquote within nested content. It contains multiple lines
+                and should be extracted as a cohesive unit despite being deeply nested
+                within the HTML structure."
+              </blockquote>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collapsible List Section -->
+    <section class="mt-2" data-testid="collapsible-section">
+      <h2>Collapsible Content Lists</h2>
+      <ul class="collapsible-list">
+        <li>
+          <div class="list-header">
+            <span>Category A: Web Development</span>
+            <span class="list-icon">▶</span>
+          </div>
+          <div class="list-content">
+            <p>Content about web development services, technologies, and methodologies.</p>
+            <ul>
+              <li>Frontend Development (React, Vue, Angular)</li>
+              <li>Backend Development (Node.js, Python, PHP)</li>
+              <li>Full-Stack Solutions</li>
+              <li>API Development and Integration</li>
+            </ul>
+          </div>
+        </li>
+
+        <li>
+          <div class="list-header">
+            <span>Category B: Mobile Applications</span>
+            <span class="list-icon">▶</span>
+          </div>
+          <div class="list-content">
+            <p>Comprehensive mobile application development for iOS and Android platforms.</p>
+            <table class="nested-table">
+              <thead>
+                <tr>
+                  <th>Platform</th>
+                  <th>Technology</th>
+                  <th>Features</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>iOS</td>
+                  <td>Swift, SwiftUI</td>
+                  <td>Native performance, latest iOS features</td>
+                </tr>
+                <tr>
+                  <td>Android</td>
+                  <td>Kotlin, Jetpack Compose</td>
+                  <td>Material Design, Google services</td>
+                </tr>
+                <tr>
+                  <td>Cross-platform</td>
+                  <td>React Native, Flutter</td>
+                  <td>Code reusability, faster development</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </li>
+
+        <li>
+          <div class="list-header">
+            <span>Category C: Data Analytics</span>
+            <span class="list-icon">▶</span>
+          </div>
+          <div class="list-content">
+            <p>Advanced data analytics and business intelligence solutions.</p>
+            <div class="code-block">
+              <code>
+// Example data processing pipeline
+const data = await fetchData();
+const processed = data
+  .filter(item => item.value > 0)
+  .map(item => ({
+    ...item,
+    calculated: item.value * 1.2
+  }));
+              </code>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Dynamic Content Section -->
+    <section class="mt-2 mb-2" data-testid="dynamic-content-section">
+      <h2>Dynamic Content Loading</h2>
+      <div class="card">
+        <p>This section demonstrates content that loads dynamically via JavaScript.</p>
+        <button class="btn btn-primary" data-load-content="dynamic-container">Load Dynamic Content</button>
+        <div id="dynamic-container" class="mt-2"></div>
+      </div>
+    </section>
+
+    <!-- Pricing Table -->
+    <section class="mt-2 mb-2" data-testid="pricing-section">
+      <h2 class="text-center">Pricing Plans</h2>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <h3>Basic</h3>
+          <div class="price">$29<span style="font-size: 1rem;">/mo</span></div>
+          <ul>
+            <li>✓ 10 Projects</li>
+            <li>✓ Basic Support</li>
+            <li>✓ 5GB Storage</li>
+            <li>✗ Advanced Analytics</li>
+            <li>✗ Priority Support</li>
+          </ul>
+          <button class="btn btn-primary">Choose Plan</button>
+        </div>
+
+        <div class="pricing-card featured">
+          <h3>Professional</h3>
+          <div class="price">$79<span style="font-size: 1rem;">/mo</span></div>
+          <ul>
+            <li>✓ Unlimited Projects</li>
+            <li>✓ Priority Support</li>
+            <li>✓ 50GB Storage</li>
+            <li>✓ Advanced Analytics</li>
+            <li>✓ API Access</li>
+          </ul>
+          <button class="btn btn-primary">Choose Plan</button>
+        </div>
+
+        <div class="pricing-card">
+          <h3>Enterprise</h3>
+          <div class="price">Custom</div>
+          <ul>
+            <li>✓ Unlimited Everything</li>
+            <li>✓ Dedicated Support</li>
+            <li>✓ Unlimited Storage</li>
+            <li>✓ Custom Integrations</li>
+            <li>✓ SLA Guarantee</li>
+          </ul>
+          <button class="btn btn-primary">Contact Sales</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div id="info-modal" class="modal">
+    <div class="modal-content">
+      <button class="modal-close">&times;</button>
+      <h2>Important Information</h2>
+      <p>This is a modal dialog that overlays the main content. Modals can contain complex nested structures:</p>
+      <ul>
+        <li>Lists within modals</li>
+        <li>Tables within modals</li>
+        <li>Forms within modals</li>
+      </ul>
+      <table>
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Modal Content Extraction</td>
+            <td>✓ Supported</td>
+          </tr>
+          <tr>
+            <td>Nested Tables</td>
+            <td>✓ Supported</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer data-testid="main-footer">
+    <div class="footer-grid">
+      <div class="footer-section">
+        <h4>About Velocity Digital</h4>
+        <p>Leading enterprise technology consulting firm specializing in digital transformation, custom software development, and cloud solutions since 2010.</p>
+      </div>
+
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="blog.html">Blog</a></li>
+      <li><a href="advanced-features.html">Advanced</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#web">Web Development</a></li>
+          <li><a href="services.html#mobile">Mobile Apps</a></li>
+          <li><a href="services.html#data">Data Analytics</a></li>
+          <li><a href="services.html#consulting">Consulting</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Contact Info</h4>
+        <p>Email: contact@velocitydigital.com</p>
+        <p>Phone: (415) 555-8800</p>
+        <p>Address: 1425 Market Street, Suite 2200, San Francisco, CA 94103</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Test Website | Timeline & Team Information</title>
+  <meta name="description" content="Learn about our company history, team members, and values through interactive timelines, team cards, and detailed modals.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav data-testid="main-navigation">
+    <ul>
+      <li class="logo">Velocity Digital</li>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="advanced-features.html">Advanced</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" data-testid="about-hero">
+    <h1>About Velocity Digital</h1>
+    <p>Building the future of technology solutions since 2010</p>
+  </section>
+
+  <!-- Main Content -->
+  <main class="container">
+    <!-- Company Overview -->
+    <section data-testid="overview-section">
+      <h2>Who We Are</h2>
+      <div class="card">
+        <p>Velocity Digital is a leading technology solutions provider specializing in web development, mobile applications, data analytics, and consulting services. Founded in 2010, we've grown from a small startup to a team of over 150 professionals serving clients worldwide.</p>
+
+        <div class="card-grid mt-2">
+          <div class="card">
+            <h3>Our Mission</h3>
+            <p>To empower businesses through innovative technology solutions that drive growth, efficiency, and competitive advantage in the digital age.</p>
+          </div>
+
+          <div class="card">
+            <h3>Our Vision</h3>
+            <p>To be the most trusted technology partner, known for delivering exceptional solutions that transform how businesses operate and engage with their customers.</p>
+          </div>
+
+          <div class="card">
+            <h3>Our Values</h3>
+            <ul>
+              <li>Excellence in execution</li>
+              <li>Client-centric approach</li>
+              <li>Continuous innovation</li>
+              <li>Collaborative teamwork</li>
+              <li>Ethical business practices</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Company Timeline -->
+    <section class="mt-2" data-testid="timeline-section">
+      <h2 class="text-center">Our Journey</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h3>2010 - The Beginning</h3>
+            <p><strong>Founded by three tech enthusiasts</strong></p>
+            <p>Velocity Digital was born in a small garage in Tech City, driven by a passion for creating elegant technology solutions. Our first project was a simple website builder that gained 1,000 users in the first month.</p>
+            <ul>
+              <li>3 founding members</li>
+              <li>$50K initial investment</li>
+              <li>First office: 500 sq ft garage</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h3>2012 - First Major Client</h3>
+            <p><strong>Breaking into enterprise market</strong></p>
+            <p>Secured our first enterprise client, a Fortune 500 company, to develop their customer portal. This project validated our capabilities and opened doors to larger opportunities.</p>
+            <ul>
+              <li>Team grew to 15 people</li>
+              <li>Moved to proper office space</li>
+              <li>Revenue: $500K</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h3>2014 - Mobile Revolution</h3>
+            <p><strong>Expanded into mobile development</strong></p>
+            <p>Launched our mobile development division, recognizing the shift toward mobile-first experiences. Built 50+ mobile apps in the first year.</p>
+            <table class="nested-table">
+              <thead>
+                <tr>
+                  <th>Metric</th>
+                  <th>2013</th>
+                  <th>2014</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Team Size</td>
+                  <td>15</td>
+                  <td>40</td>
+                </tr>
+                <tr>
+                  <td>Projects</td>
+                  <td>25</td>
+                  <td>75</td>
+                </tr>
+                <tr>
+                  <td>Revenue</td>
+                  <td>$500K</td>
+                  <td>$2M</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h3>2016 - Series A Funding</h3>
+            <p><strong>$10M investment to scale operations</strong></p>
+            <p>Raised Series A funding from leading venture capital firms. Used funds to expand team, open new offices, and invest in R&D.</p>
+            <details>
+              <summary>Funding Details</summary>
+              <ul>
+                <li>Lead investor: TechVentures Capital</li>
+                <li>Total raised: $10M</li>
+                <li>Valuation: $40M</li>
+                <li>Use of funds: 40% hiring, 30% R&D, 20% marketing, 10% operations</li>
+              </ul>
+            </details>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h3>2018 - Data Analytics Division</h3>
+            <p><strong>Launched data analytics services</strong></p>
+            <p>Recognizing the growing importance of data-driven decision making, we launched our data analytics and business intelligence division.</p>
+            <ul>
+              <li>Hired 20 data scientists</li>
+              <li>Partnered with major cloud providers</li>
+              <li>Developed proprietary analytics platform</li>
+              <li>Served 100+ analytics clients</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h3>2020 - Global Expansion</h3>
+            <p><strong>Opened international offices</strong></p>
+            <p>Expanded globally with offices in London, Singapore, and Sydney. Began serving clients in over 30 countries.</p>
+            <div class="code-block">
+              <code>
+# Global footprint by 2020
+offices = {
+  "North America": ["Tech City", "Silicon Valley"],
+  "Europe": ["London", "Berlin"],
+  "Asia Pacific": ["Singapore", "Sydney"],
+  "Total Employees": 150
+}
+              </code>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h3>2022 - AI & Machine Learning</h3>
+            <p><strong>Invested heavily in AI capabilities</strong></p>
+            <p>Established AI research lab and began offering ML-powered solutions. Developed custom AI models for predictive analytics, natural language processing, and computer vision.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h3>2024 - Present Day</h3>
+            <p><strong>Industry leader with 150+ team members</strong></p>
+            <p>Today, Velocity Digital is recognized as a leading technology solutions provider, with a diverse portfolio of successful projects and satisfied clients worldwide.</p>
+            <button class="btn btn-primary" data-modal="stats-modal">View Current Statistics</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="mt-2" data-testid="team-section">
+      <h2 class="text-center">Meet Our Leadership Team</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Sarah Johnson</h3>
+          <p><strong>CEO & Co-Founder</strong></p>
+          <p>Sarah leads Velocity Digital's strategic vision and operations. With 20+ years in technology, she previously held executive positions at leading tech companies.</p>
+          <button class="btn btn-secondary" data-modal="sarah-modal">View Full Bio</button>
+        </article>
+
+        <article class="card">
+          <h3>Michael Chen</h3>
+          <p><strong>CTO & Co-Founder</strong></p>
+          <p>Michael oversees all technical operations and innovation initiatives. He holds a PhD in Computer Science from MIT and has 15+ patents.</p>
+          <button class="btn btn-secondary" data-modal="michael-modal">View Full Bio</button>
+        </article>
+
+        <article class="card">
+          <h3>Emily Rodriguez</h3>
+          <p><strong>CFO</strong></p>
+          <p>Emily manages financial operations and investor relations. Former investment banker with expertise in tech sector M&A and growth strategies.</p>
+          <button class="btn btn-secondary" data-modal="emily-modal">View Full Bio</button>
+        </article>
+
+        <article class="card">
+          <h3>David Kim</h3>
+          <p><strong>VP of Engineering</strong></p>
+          <p>David leads our engineering teams across all offices. Previously led engineering at successful startups and large tech companies.</p>
+          <button class="btn btn-secondary" data-modal="david-modal">View Full Bio</button>
+        </article>
+
+        <article class="card">
+          <h3>Lisa Thompson</h3>
+          <p><strong>VP of Product</strong></p>
+          <p>Lisa drives product strategy and development. Expert in user experience design and product management with 12+ years experience.</p>
+          <button class="btn btn-secondary" data-modal="lisa-modal">View Full Bio</button>
+        </article>
+
+        <article class="card">
+          <h3>James Wilson</h3>
+          <p><strong>VP of Sales</strong></p>
+          <p>James leads our sales and business development efforts. Track record of growing B2B technology sales from $1M to $50M.</p>
+          <button class="btn btn-secondary" data-modal="james-modal">View Full Bio</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- Company Statistics -->
+    <section class="mt-2" data-testid="stats-section">
+      <h2 class="text-center">By The Numbers</h2>
+      <div class="card-grid">
+        <div class="card text-center">
+          <h3 style="color: var(--primary-color); font-size: 3rem;">150+</h3>
+          <p><strong>Team Members</strong></p>
+          <p>Talented professionals across 6 offices worldwide</p>
+        </div>
+
+        <div class="card text-center">
+          <h3 style="color: var(--primary-color); font-size: 3rem;">500+</h3>
+          <p><strong>Projects Completed</strong></p>
+          <p>Successfully delivered since 2010</p>
+        </div>
+
+        <div class="card text-center">
+          <h3 style="color: var(--primary-color); font-size: 3rem;">98%</h3>
+          <p><strong>Client Satisfaction</strong></p>
+          <p>Based on post-project surveys</p>
+        </div>
+
+        <div class="card text-center">
+          <h3 style="color: var(--primary-color); font-size: 3rem;">30+</h3>
+          <p><strong>Countries Served</strong></p>
+          <p>Clients across six continents</p>
+        </div>
+
+        <div class="card text-center">
+          <h3 style="color: var(--primary-color); font-size: 3rem;">$50M+</h3>
+          <p><strong>Annual Revenue</strong></p>
+          <p>2024 projected revenue</p>
+        </div>
+
+        <div class="card text-center">
+          <h3 style="color: var(--primary-color); font-size: 3rem;">15</h3>
+          <p><strong>Industry Awards</strong></p>
+          <p>Recognition for innovation and excellence</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Awards & Recognition -->
+    <section class="mt-2" data-testid="awards-section">
+      <h2>Awards & Recognition</h2>
+      <div class="table-container">
+        <table data-testid="awards-table">
+          <caption>Recent Awards and Achievements</caption>
+          <thead>
+            <tr>
+              <th>Year</th>
+              <th>Award</th>
+              <th>Organization</th>
+              <th>Category</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>2024</td>
+              <td>Best Technology Solutions Provider</td>
+              <td>Tech Excellence Awards</td>
+              <td>Innovation</td>
+            </tr>
+            <tr>
+              <td>2024</td>
+              <td>Top 50 Startups to Watch</td>
+              <td>Tech Magazine</td>
+              <td>Growth</td>
+            </tr>
+            <tr>
+              <td>2023</td>
+              <td>Excellence in Mobile Development</td>
+              <td>Mobile World Awards</td>
+              <td>Mobile</td>
+            </tr>
+            <tr>
+              <td>2023</td>
+              <td>Best AI Implementation</td>
+              <td>AI Innovation Summit</td>
+              <td>AI/ML</td>
+            </tr>
+            <tr>
+              <td>2022</td>
+              <td>Fastest Growing Tech Company</td>
+              <td>Business Growth Association</td>
+              <td>Growth</td>
+            </tr>
+            <tr>
+              <td>2022</td>
+              <td>Customer Choice Award</td>
+              <td>Tech Review</td>
+              <td>Customer Satisfaction</td>
+            </tr>
+            <tr>
+              <td>2021</td>
+              <td>Innovation of the Year</td>
+              <td>Tech Innovation Forum</td>
+              <td>Innovation</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Culture & Values -->
+    <section class="mt-2 mb-2" data-testid="culture-section">
+      <h2>Our Culture & Values</h2>
+      <div class="accordion">
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <h3>Excellence in Execution</h3>
+            <span class="accordion-icon">▼</span>
+          </div>
+          <div class="accordion-content">
+            <div class="accordion-body">
+              <p>We are committed to delivering exceptional quality in everything we do. This means:</p>
+              <ul>
+                <li>Rigorous quality assurance processes</li>
+                <li>Attention to detail in every deliverable</li>
+                <li>Continuous improvement mindset</li>
+                <li>Going above and beyond expectations</li>
+              </ul>
+              <blockquote>
+                "Excellence is not a destination; it is a continuous journey that never ends." - Brian Tracy
+              </blockquote>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <h3>Client-Centric Approach</h3>
+            <span class="accordion-icon">▼</span>
+          </div>
+          <div class="accordion-content">
+            <div class="accordion-body">
+              <p>Our clients' success is our success. We prioritize:</p>
+              <ul>
+                <li>Deep understanding of client needs and goals</li>
+                <li>Transparent communication throughout projects</li>
+                <li>Flexible solutions tailored to specific requirements</li>
+                <li>Long-term partnerships, not just transactions</li>
+              </ul>
+              <p><strong>Client testimonials:</strong></p>
+              <div class="card">
+                <p><em>"Velocity Digital transformed our digital presence. Their team understood our vision and delivered beyond expectations."</em></p>
+                <p>- John Smith, CEO of Tech Corp</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <h3>Continuous Innovation</h3>
+            <span class="accordion-icon">▼</span>
+          </div>
+          <div class="accordion-content">
+            <div class="accordion-body">
+              <p>We stay at the forefront of technology through:</p>
+              <ul>
+                <li>Dedicated R&D budget (15% of revenue)</li>
+                <li>Regular tech talks and knowledge sharing</li>
+                <li>Partnerships with technology leaders</li>
+                <li>Encouraging experimentation and learning</li>
+              </ul>
+              <p><strong>Recent innovations:</strong></p>
+              <ol>
+                <li>Proprietary AI-powered analytics platform</li>
+                <li>Low-code development framework</li>
+                <li>Automated testing suite</li>
+                <li>Real-time collaboration tools</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <h3>Collaborative Teamwork</h3>
+            <span class="accordion-icon">▼</span>
+          </div>
+          <div class="accordion-content">
+            <div class="accordion-body">
+              <p>We believe great results come from great teams:</p>
+              <ul>
+                <li>Cross-functional collaboration</li>
+                <li>Open communication channels</li>
+                <li>Diverse perspectives and backgrounds</li>
+                <li>Shared ownership of outcomes</li>
+              </ul>
+              <p><strong>Team benefits:</strong></p>
+              <table class="nested-table">
+                <thead>
+                  <tr>
+                    <th>Benefit</th>
+                    <th>Description</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Flexible Work</td>
+                    <td>Remote, hybrid, or office options</td>
+                  </tr>
+                  <tr>
+                    <td>Learning Budget</td>
+                    <td>$2,000/year for courses and conferences</td>
+                  </tr>
+                  <tr>
+                    <td>Health & Wellness</td>
+                    <td>Comprehensive health insurance + gym membership</td>
+                  </tr>
+                  <tr>
+                    <td>Paid Time Off</td>
+                    <td>Unlimited PTO policy</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Team Member Modals -->
+  <div id="sarah-modal" class="modal">
+    <div class="modal-content">
+      <button class="modal-close">&times;</button>
+      <h2>Sarah Johnson - CEO & Co-Founder</h2>
+      <h3>Background</h3>
+      <p>Sarah co-founded Velocity Digital in 2010 with a vision to create technology solutions that make a real difference for businesses. Prior to Velocity Digital, she held executive positions at Microsoft and Google, where she led product teams and gained deep expertise in software development and business strategy.</p>
+
+      <h3>Education</h3>
+      <ul>
+        <li>MBA, Harvard Business School (2008)</li>
+        <li>BS Computer Science, Stanford University (2003)</li>
+      </ul>
+
+      <h3>Key Achievements</h3>
+      <ul>
+        <li>Led Velocity Digital from 3 to 150+ employees</li>
+        <li>Secured $25M in venture funding</li>
+        <li>Named "Tech Leader of the Year" (2023)</li>
+        <li>Featured in Forbes 30 Under 30 (2012)</li>
+      </ul>
+
+      <h3>Speaking Engagements</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Event</th>
+            <th>Year</th>
+            <th>Topic</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>TechCrunch Disrupt</td>
+            <td>2024</td>
+            <td>Building Scalable Tech Companies</td>
+          </tr>
+          <tr>
+            <td>Web Summit</td>
+            <td>2023</td>
+            <td>The Future of AI in Business</td>
+          </tr>
+          <tr>
+            <td>SXSW</td>
+            <td>2022</td>
+            <td>Leadership in Tech</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div id="michael-modal" class="modal">
+    <div class="modal-content">
+      <button class="modal-close">&times;</button>
+      <h2>Michael Chen - CTO & Co-Founder</h2>
+      <h3>Background</h3>
+      <p>Michael is the technical visionary behind Velocity Digital's innovative solutions. With a PhD in Computer Science from MIT, he brings deep expertise in software architecture, AI, and distributed systems. Before co-founding Velocity Digital, he was a senior engineer at Amazon and contributed to several open-source projects.</p>
+
+      <h3>Education</h3>
+      <ul>
+        <li>PhD Computer Science, MIT (2009)</li>
+        <li>MS Computer Science, MIT (2006)</li>
+        <li>BS Computer Engineering, UC Berkeley (2004)</li>
+      </ul>
+
+      <h3>Patents & Publications</h3>
+      <ul>
+        <li>15+ patents in distributed systems and ML</li>
+        <li>50+ technical publications</li>
+        <li>Regular contributor to ACM and IEEE conferences</li>
+      </ul>
+
+      <h3>Technical Expertise</h3>
+      <div class="code-block">
+        <code>
+const expertise = {
+  languages: ["Python", "JavaScript", "Go", "Rust"],
+  frameworks: ["React", "TensorFlow", "PyTorch"],
+  specializations: [
+    "Distributed Systems",
+    "Machine Learning",
+    "Cloud Architecture",
+    "DevOps"
+  ]
+};
+        </code>
+      </div>
+    </div>
+  </div>
+
+  <div id="emily-modal" class="modal">
+    <div class="modal-content">
+      <button class="modal-close">&times;</button>
+      <h2>Emily Rodriguez - CFO</h2>
+      <h3>Background</h3>
+      <p>Emily joined Velocity Digital in 2015 as CFO, bringing extensive experience in financial management and strategic planning. She previously worked as an investment banker at Goldman Sachs, specializing in technology sector M&A.</p>
+
+      <h3>Education</h3>
+      <ul>
+        <li>MBA Finance, Wharton School (2010)</li>
+        <li>BA Economics, Yale University (2006)</li>
+        <li>CFA Charterholder</li>
+      </ul>
+
+      <h3>Key Achievements</h3>
+      <ul>
+        <li>Led successful Series A and Series B funding rounds</li>
+        <li>Improved operational efficiency by 40%</li>
+        <li>Established financial controls and reporting systems</li>
+        <li>Built finance team from 1 to 12 members</li>
+      </ul>
+    </div>
+  </div>
+
+  <div id="david-modal" class="modal">
+    <div class="modal-content">
+      <button class="modal-close">&times;</button>
+      <h2>David Kim - VP of Engineering</h2>
+      <p>David leads engineering teams across all Velocity Digital offices. With 15+ years in software engineering, he previously led teams at Uber and Airbnb. Expert in scaling engineering organizations and building high-performance teams.</p>
+    </div>
+  </div>
+
+  <div id="lisa-modal" class="modal">
+    <div class="modal-content">
+      <button class="modal-close">&times;</button>
+      <h2>Lisa Thompson - VP of Product</h2>
+      <p>Lisa drives product strategy and manages Velocity Digital's product portfolio. Former product leader at Netflix, she brings expertise in user research, product-market fit, and go-to-market strategy.</p>
+    </div>
+  </div>
+
+  <div id="james-modal" class="modal">
+    <div class="modal-content">
+      <button class="modal-close">&times;</button>
+      <h2>James Wilson - VP of Sales</h2>
+      <p>James leads sales and business development, bringing 20+ years of B2B technology sales experience. He previously held sales leadership roles at Salesforce and Oracle, consistently exceeding revenue targets.</p>
+    </div>
+  </div>
+
+  <div id="stats-modal" class="modal">
+    <div class="modal-content">
+      <button class="modal-close">&times;</button>
+      <h2>Velocity Digital 2024 Statistics</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Metric</th>
+            <th>Value</th>
+            <th>YoY Growth</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Revenue</td>
+            <td>$50M</td>
+            <td>+45%</td>
+          </tr>
+          <tr>
+            <td>Employees</td>
+            <td>150</td>
+            <td>+25%</td>
+          </tr>
+          <tr>
+            <td>Active Clients</td>
+            <td>200+</td>
+            <td>+35%</td>
+          </tr>
+          <tr>
+            <td>Projects Completed</td>
+            <td>120</td>
+            <td>+30%</td>
+          </tr>
+          <tr>
+            <td>Client Retention</td>
+            <td>95%</td>
+            <td>+5%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer data-testid="main-footer">
+    <div class="footer-grid">
+      <div class="footer-section">
+        <h4>About Velocity Digital</h4>
+        <p>Leading enterprise technology consulting firm specializing in digital transformation, custom software development, and cloud solutions since 2010.</p>
+      </div>
+
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="blog.html">Blog</a></li>
+      <li><a href="advanced-features.html">Advanced</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#web">Web Development</a></li>
+          <li><a href="services.html#mobile">Mobile Apps</a></li>
+          <li><a href="services.html#data">Data Analytics</a></li>
+          <li><a href="services.html#consulting">Consulting</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Contact Info</h4>
+        <p>Email: contact@velocitydigital.com</p>
+        <p>Phone: (415) 555-8800</p>
+        <p>Address: 1425 Market Street, Suite 2200, San Francisco, CA 94103</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
